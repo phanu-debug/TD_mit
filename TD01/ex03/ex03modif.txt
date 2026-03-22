@@ -1,0 +1,21 @@
+VARIABLES
+  	a, b, c, d : reel
+DEBUT
+  	AFFICHER "Entrer la valeur de A : "
+  	LIRE (a) 
+  	AFFICHER "Entrer la valeur de B : "
+  	LIRE (b) 
+  	AFFICHER "Entrer la valeur de c : "
+  	LIRE (c) 
+  	d <- a
+  	a <- b
+  	b <- c
+  	c <- d
+  	AFFICHER "A = "
+  	AFFICHER* a
+  	AFFICHER "B = "
+  	AFFICHER* b
+  	AFFICHER "C = "
+  	AFFICHER* c
+FIN
+

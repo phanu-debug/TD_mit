@@ -1,0 +1,13 @@
+VARIABLES
+  	n, i, sum : entier
+DEBUT
+  	AFFICHER "Entrer n : "
+  	LIRE (n) 
+  	sum <- 1
+  	POUR (i <- 2; i <= n; i <- i +1) ALORS
+    		sum <- sum + i
+    	FINPOUR
+  	AFFICHER "Le resultat est : "
+  	AFFICHER* sum
+FIN
+

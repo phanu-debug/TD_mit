@@ -1,0 +1,15 @@
+VARIABLES
+  	n2 : reel
+	n1 : reel
+DEBUT
+  	AFFICHER "Entrer le premier nombre non null : "
+  	LIRE (n1) 
+  	AFFICHER "Entrer le deuxieme nombre non null : "
+  	LIRE (n2) 
+  	SI ((n1 > 0 ET n2 > 0) OU (n1 < 0 ET n2 < 0)) ALORS
+    		AFFICHER "Le produit de ces deux nombres est positif."
+    	SINON
+      		AFFICHER "Le produit des deux nombres et negatif."
+      FINSI
+FIN
+

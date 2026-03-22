@@ -1,0 +1,15 @@
+VARIABLES
+  	note1, note2, somme, moyenne : reel
+DEBUT
+  	AFFICHER "Entrer la premiere note : "
+  	LIRE (note1) 
+  	AFFICHER "Entrer la deuxieme note : "
+  	LIRE (note2) 
+  	somme <- note1 + note2
+  	moyenne <- somme / 2
+  	AFFICHER "La somme des deux notes est "
+  	AFFICHER* somme
+  	AFFICHER "La moyenne est "
+  	AFFICHER* moyenne
+FIN
+

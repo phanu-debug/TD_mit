@@ -1,0 +1,10 @@
+VARIABLES
+  	n, i : entier
+DEBUT
+  	AFFICHER "Entrer n : "
+  	LIRE n
+  	POUR (i <- 1; i <= n; i <- i + 1) ALORS
+    		AFFICHER i
+    	FINPOUR
+FIN
+

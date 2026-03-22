@@ -1,0 +1,17 @@
+VARIABLES
+  	n, i : entier
+  	T, RT : tableau entier
+DEBUT
+  	AFFICHER "Entrer la taille du tableau maximum 50 : "
+  	LIRE (n) 
+  	POUR (i <- 0; i < n: i <- i + 1) ALORS
+    		LIRE (T[i]) 
+    		RT[n-1-i] <- T[i]
+    	FINPOUR
+  	POUR (i <- 0; i < n: i <- i + 1) ALORS
+    		AFFICHER RT[i]
+    		AFFICHER " | "
+    	FINPOUR
+  	AFFICHER "  "
+FIN
+

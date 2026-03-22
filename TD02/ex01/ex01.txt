@@ -1,0 +1,20 @@
+VARIABLES
+  	n, i, sum : entier 
+  	T[50] : tableau entier
+DEBUT
+  	AFFICHER "Entrer la taille du tableau ( <= 50) :"
+  	LIRE (n) 
+  	sum <- 0
+  	POUR (i <- 0; i < n; i <- i + 1) ALORS
+    		LIRE (T[i]) 
+    		sum <- sum + T[i]
+    	FINPOUR
+  	POUR (i <- 0; i < n; i <- i + 1) ALORS
+    		AFFICHER T[i]
+    		AFFICHER " | "
+    	FINPOUR
+  	AFFICHER* "  "
+  	AFFICHER "La somme des elements du tableau est de : "
+  	AFFICHER* sum
+FIN
+

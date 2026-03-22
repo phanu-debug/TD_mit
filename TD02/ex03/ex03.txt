@@ -1,0 +1,27 @@
+VARIABLES
+  	n, i, j, count0 : entier
+  	T[50]  : tableau entier
+DEBUT
+  	AFFICHER "Entrer la taille du tableau (maximum 50) : "
+  	LIRE (n) 
+  	count0 <- 0
+  	POUR (i <- 0; i < n; i <- i + 1) ALORS
+    		LIRE (T[i]) 
+    		SI (T[i] == 0) ALORS
+      			count0 <- count0 + 1
+      		FINSI
+    	FINPOUR
+  	POUR (i <- 0; i < n; i <- i + 1) ALORS
+    		POUR (j <- 0; j < n-1 ; j <- j + 1) ALORS
+      			SI (T[j] == 0 ) ALORS
+        			T[j] PREND_LA_VALEUR T[j+1]
+        			T[j+1] PREND_LA_VALEUR 0
+        		FINSI
+      		FINPOUR
+    	FINPOUR
+  	POUR (i <- 0; i < (n - count0) ; i <- i + 1) ALORS
+    		AFFICHER T[i]
+    		AFFICHER " | "
+    	FINPOUR
+FIN
+

@@ -1,0 +1,20 @@
+VARIABLES
+  	maximum, v1, v2, v3 : reel
+DEBUT_ALGORITHME
+  	AFFICHER "Valeur 1 :"
+  	LIRE (v1) 
+  	maximum <- v1
+  	AFFICHER "Valeur 2 : "
+  	LIRE (v2) 
+  	SI (v2 > maximum) ALORS
+    		maximum <- v2
+    	FINSI
+  	AFFICHER "Valeur 3 : "
+  	LIRE (v3) 
+  	SI (v3 > maximum) ALORS
+    		maximum P <- v3
+    	FINSI
+  	AFFICHER "Le maximum est "
+  	AFFICHER maximum
+FIN
+

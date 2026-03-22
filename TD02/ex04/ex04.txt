@@ -1,0 +1,66 @@
+VARIABLES
+  	n, i, j, count0, countpos, countneg, newlen, c, pos : entier
+  	T[50] , TPOS[50] , TNEG[50] : tableau entier
+
+DEBUT
+  	AFFICHER "Entrer la taille du tableau (maximum 50) : "
+  	LIRE (n) 
+  	count0 <- 0
+  	countpos <- 0
+  	countneg <- 0
+  	POUR (i <- 0; i < n; i <- i + 1) ALORS
+    		LIRE (T[i]) 	
+    		SI (T[i] = 0) ALORS
+      			count0 <- count0 + 1
+      		SINON
+        		SI (T[i] > 0) ALORS
+          			countpos <- countpos + 1
+          		SINON
+            			countneg <- countneg + 1
+            	FINSI
+    	FINPOUR
+  	POUR (i <- 0; i < n; i <- i + 1) ALORS
+    		POUR (j <- 0; j < n-1; j <- j + 1) ALORS
+      			SI (T[j] = 0 ) ALORS
+        			T[j] <- T[j+1]
+        			T[j+1] <- 0
+        		FINSI
+      		FINPOUR
+    	FINPOUR
+  	newlen <- n - count0
+  	pos <- 0
+  	POUR (i <- 0; i < countpos; i <- i + 1) ALORS
+    		c <- 0
+    		TANT QUE ((c = 0) ET (pos < newlen)) FAIRE
+      			SI (T[pos] > 0) ALORS
+        			TPOS[i] <- T[pos]
+        			c <- 1
+        		FINSI
+     			pos <- pos + 1
+      		FINTANT QUE
+    	FINPOUR
+  	pos <- 0
+  	POUR (i <- 0; i < countneg; i <- i + 1) ALORS
+    		c <- 0
+    		TANT QUE ((c == 0) ET (pos < newlen)) FAIRE
+      			SI (T[pos] < 0) ALORS
+        			TNEG[i] <- T[pos]
+        			c <- 1
+        		FINSI
+      			pos <- pos + 1
+      		FINTANT QUE
+    	FINPOUR
+  	AFFICHER "TPOS : "
+  	POUR (i <- 0; i < countpos; i <- i + 1) ALORS
+    		AFFICHER TPOS[i]
+    		AFFICHER " | "
+    	FIN_POUR
+  	AFFICHER* "  "
+  	AFFICHER "TNEG : "
+  	POUR (i <- 0; i < countneg; i <- i + 1) ALORS
+    		AFFICHER TNEG[i]
+    		AFFICHER " | "
+    	FINPOUR
+  	AFFICHER* "  "
+FIN
+

@@ -1,0 +1,14 @@
+VARIABLES
+  	n, i : entier
+DEBUT
+  	AFFICHER "Entrer n : "
+  	LIRE (n) 
+  	AFFICHER "Les diviseurs de n sont : "
+  	POUR (i <- 1; i<= n; i <- i + 1) ALORS
+    		SI ((n%i) == 0) ALORS
+      			AFFICHER i
+      			AFFICHER "  "
+      		FINSI
+    	FINPOUR
+FIN
+

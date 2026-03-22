@@ -1,0 +1,15 @@
+VARIABLES
+  	n, i, fac : entier
+DEBUT
+  	AFFICHER "Entrer n pour calculer son factorielle : "
+  	LIRE (n) 
+  	fac <- 1
+  	POUR (i <- 2; i <= n ; i <- i + 1) ALORS
+    		fac <- fac * i
+    	FINPOUR
+  	AFFICHER "La factorielle de "
+  	AFFICHER n
+  	AFFICHER " est : "
+  	AFFICHER* fac
+FIN
+

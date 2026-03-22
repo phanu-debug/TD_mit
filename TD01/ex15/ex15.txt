@@ -1,0 +1,17 @@
+VARIABLES
+  	n, i, j, pow, sum : entier
+DEBUT
+  	AFFICHER "Enter un entier n : "
+  	LIRE (n) 
+  	sum <- 1
+  	POUR (i <- 1 ; i <= n; i <- i + 1) ALORS
+  		pow <- 10
+  		POUR (j <- 2; j <= i: j <- j + 1) ALORS
+  			pow = pow*10
+  		FINPOUR
+    		sum <- sum + pow(10,i)
+    	FINPOUR
+  	AFFICHER "La somme est : "
+  	AFFICHER sum
+FIN
+

@@ -1,0 +1,14 @@
+VARIABLES
+  	n, i : entier
+  	sum : reel
+DEBUT
+  	AFFICHER "Enter un entier n : "
+  	LIRE (n) 
+  	sum <- 0
+  	POUR (i <- 1; i <= n; i <- i + 1) ALORS
+    		sum <- sum + (1/i)
+    	FINPOUR
+  	AFFICHER "Le resultat est : "
+  	AFFICHER* sum
+FIN
+

@@ -1,0 +1,28 @@
+VARIABLES
+	n1, n2, rest, pgcd : entier
+DEBUT
+  	AFFICHER "Entrer les deux entiers n1 et n2 :"
+  	LIRE (n1) 
+  	LIRE (n2) 
+  	SI (n1>n2) ALORS
+    		TANTQUE (n2 !=  0) FAIRE
+      			rest <- n1 mod n2
+      			n1 <- n2
+      			n2 <- rest
+      		FINTANTQUE
+    		pgcd <- n1
+    	SINON
+      		TANTQUE (n1 !=  0) FAIRE
+        		rest <- n2 mod n1
+        		n2 <- n1
+        		n1 <- rest
+        	FINTANTQUE
+      		pgcd PREND_LA_VALEUR n2
+      	FINSI
+  	SI (pgcd == 1) ALORS
+    		AFFICHER* "Les deux entiers sont premiers entre eux."
+    	SINON
+      		AFFICHER "Les deux entiers ne sont pas premier entre eux."
+      	FINSI
+FIN
+

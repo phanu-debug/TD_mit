@@ -1,0 +1,13 @@
+VARIABLES
+  	n, i, mult : entier
+DEBUT
+  	AFFICHER "Entrer un entier n : "
+  	LIRE (n) 
+  	mult <- 1
+  	POUR (i <- 2; i <= n; i <- i + 1) ALORS
+    		mult <- mult * i
+    	FINPOUR
+  	AFFICHER "Le resultat est : "
+  	AFFICHER mult
+FIN
+

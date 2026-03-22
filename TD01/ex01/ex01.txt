@@ -1,0 +1,16 @@
+VARIABLES
+	n : reel
+	
+DEBUT
+	AFFICHER "Entrer un nombre : "
+	LIRE (n) 
+  	SI (n > 0) ALORS
+    		AFFICHER* "Le nombre est positif."
+    	SINON
+      		SI (n == 0) ALORS
+        		AFFICHER* "Le nombre est egale a 0 (ni positif ni negatif."
+        	SINON
+          		AFFICHER* "Le nombre est negatif."
+      FINSI
+FIN
+

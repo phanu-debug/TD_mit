@@ -1,0 +1,16 @@
+VARIABLES
+  	note1, note2, c1, c2, moyenne : reel
+DEBUT
+  	AFFICHER "Entrer la premiere note sur 20 : "
+  	LIRE (note1) 
+  	AFFICHER "Coefficient : "
+  	LIRE (c1) 
+  	AFFICHER "Entrer la deuxieme note sur 20 : "
+  	LIRE (note2) 
+  	AFFICHER "Coefficient : "
+  	LIRE (c2) 
+  	moyenne <- ((note1*c1) + (note2*c2)) / (c1+c2)
+  	AFFICHER "La moyenne est "
+  	AFFICHER moyenne
+FIN
+

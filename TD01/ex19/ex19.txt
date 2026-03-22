@@ -1,0 +1,18 @@
+VARIABLES
+  	n, i ,compteur : entier
+DEBUT
+  	AFFICHER "Enter le nombre entier n : "
+  	LIRE (n1) 
+  	compteur <- 0
+  	POUR (i <- 1; i <= n; i <- i + 1) ALORS
+    		SI (n mod i == 0) ALORS
+      			compteur <- compteur + 1
+      		FINSI
+    	FINPOUR
+  	SI (compteur = 2) ALORS
+    		AFFICHER* "C'est un nombre premier."
+    	SINON
+      		AFFICHER "Ce n'est pas un nombre premier."
+      	FINSI
+FIN
+

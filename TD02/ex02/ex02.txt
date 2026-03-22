@@ -1,0 +1,40 @@
+VARIABLES
+  	n, i, max, min : entier
+	T[50] : tableau entier
+DEBUT
+  	AFFICHER "Entrer n (inferieur ou egale a 50) :"
+  	LIRE (n) 
+  	POUR (i <- 0; i < n; i <- i + 1) ALORS
+    		LIRE (T[i]) 
+    	FINPOUR
+  	min <- T[0]
+  	max <- T[0]
+ 	POUR (i <- 0; i < n; i <- i + 1) ALORS
+    		SI (T[i] > max) ALORS
+      			max <- T[i]
+       		FINSI
+       		SI (T[i] < min) ALORS
+      			min PREND_LA_VALEUR T[i]
+		FINSI
+    	FINPOUR
+  	AFFICHER "Le maximum est : "
+  	AFFICHER* max
+  	AFFICHER "Position : "
+  	POUR (i <- 0; i < n; i <- i + 1) ALORS
+    		SI (T[i] = max) ALORS
+      			AFFICHER i
+      			AFFICHER " , "
+      	FINSI
+    	FINPOUR
+  	AFFICHER* "  "
+  	AFFICHER "Le minimum est : "
+  	AFFICHER* min
+  	AFFICHER "Position : "
+  	POUR (i <- 0; i < n; i <- i + 1) ALORS
+    		SI (T[i] = min) ALORS
+      			AFFICHER i
+      			AFFICHER " ,  "
+      		FINSI
+    	FINPOUR
+FIN
+
